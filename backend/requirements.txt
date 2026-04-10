@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlmodel
+pydantic
+pydantic-settings
+alembic
+pyjwt
+passlib[bcrypt]
+python-multipart
+openai
+httpx
+plantuml
+six
